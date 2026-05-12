@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="/style.css">
+    <meta charset="UTF-8">
+    <title>Результаты квеста</title>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="results-container">
+            <h1>Поздравляем с завершением квеста!</h1>
+            <div id="final-score"></div>
+            <p class="text-p">Дополнительную информацию вы можете найти ниже</p>
+            <button onclick="window.location.href='/project.html'">Вернуться в меню</button>
+        </div>
+        <div class="my-email">
+            <div class="container email">
+                <div class="block-">
+                    <div>
+                        <h4>Спасибо за прохождение!</h4>
+                        <p>
+                            Отправьте результаты о прохождении на электронную почту и похвастайтесь своим близким и
+                            друзьям,что вы теперь тоже кибермашина!
+                        </p>
+                    </div>
+                    <div class="email-check">
+                        <input type="email" id="emailField" placeholder="Введите адрес электронной почты">
+                        <button onclick="checkEmail()">Отправить</button>
+                    </div>
+                </div>
+                <div class="about-me">
+                    <h3>Другие работы автора</h3>
+                    <p>Если вам понравился мой It-quest, то пожалуйста оцените мои другие работы по этой ссылке <a href="">https://github.com/Romajan-IT?tab=repositories</a> вам будет не сложно, а мне приятно для моего дальнейшего развития в сфере frontend-разработки.</p>
+                </div>
+            </div>
+        </div>
+        <!--Футер йоу-->
+        <footer class="footer-result">
+            <hr>
+            <div class="blocks container">
+                <div>
+                    <span class="logo"><img src="/icons/Лого.svg" alt=""></span>
+                    <p>Испытание для ума и командного духа — ждём студентов на квесте!</p>
+                </div>
+                <div>
+                    <h4>О нас</h4>
+                    <ul>
+                        <li> <a href="https://vk.com/kitkursk">Страничка ВК</a></li>
+                        <li><a href="https://www.it-college46.ru/">Оффициальный сайт</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Свяжитесь с нами</h4>
+                    <p>Есть вопросы про квест? Мы на связи! Пишите, звоните — ответим.</p>
+                    <p>Электронная почта: pu4kursk@mail.ru</p>
+                    <p>+7 (4712) 54-09-32</p>
+                </div>
+            </div>
+            <hr>
+            <p>Колледж Информационных Технологий 2026</p>
+        </footer>
+    </div>
+    <script>
+        // Получаем баллы из localStorage
+        const block1Score = parseInt(localStorage.getItem('block1Score')) || 0;
+        const block2Score = parseInt(localStorage.getItem('block2Score')) || 0;
+        const block3Score = parseInt(localStorage.getItem('block3Score')) || 0;
+
+        const total = block1Score + block2Score + block3Score;
+        const maxPossible = 6 + 4 + 4; // Максимум баллов по всем блокам
+
+        document.getElementById('final-score').innerHTML = `
+            <p>Блок 1: ${block1Score}/6 баллов</p>
+            <p>Блок 2: ${block2Score}/4 баллов</p>
+            <p>Блок 3: ${block3Score}/4 баллов</p>
+            <p><strong>Итого: ${total}/${maxPossible} баллов</strong></p>
+        `;
+
+        // Очистка localStorage после показа результата
+        localStorage.removeItem('block1Score');
+        localStorage.removeItem('block2Score');
+        localStorage.removeItem('block3Score');
+    </script>
+</body>
+
+</html>

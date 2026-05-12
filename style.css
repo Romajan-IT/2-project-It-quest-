@@ -1,0 +1,1114 @@
+/*Используемые шрифты*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap');/*По дефолту*/
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans&display=swap');/*Для текста*/
+
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');/*Заголовки*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap');/*Заапггрейдженный более стилвый Poppins (Для более мелкой дрисни)*/
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    color: #fff;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+}
+
+.wrapper {
+    background: linear-gradient(135deg, #000000, #161616, #0f3d7a) no-repeat;
+    width: 100vw;
+    background-size: cover; /* Автоматически растягивает градиент */
+    min-height: 100vh; /* Занимает минимум всю высоту окна браузера */
+}
+
+/* (1) Шапка (11 Html)*/
+.wrapper .container .logo img{
+    width:75px;
+    height:75px;
+}
+
+header nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 0px 450px;
+    margin-bottom: 80px;
+    margin-top: -55px;
+    transition: all 0.5s ease 0s;
+}
+header nav ul li a{
+    color: #fff;
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+}
+
+header nav ul:hover{
+    transform: scale(1.075);
+}
+
+/* (2) Блок с регистрацией (23 Html) !!!!!!!!!!!!!!!!!!! 30px 40px*/
+.wrapper-2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25%;
+    background-color: transparent;
+    border: 2px solid rgb(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    border-radius: 15px;
+    padding: 30px 40px;
+    margin-left: 10%;
+    margin-top: 13%;
+}
+.target{
+    scroll-behavior: smooth;
+}
+
+.wrapper-2 h1{
+    font-family:"Montserrat", sans-serif;
+    text-align: center;
+    font-size: 40px;
+}
+.wrapper-2 .input-box{
+    width: 100%;;
+    height: 50px;
+    margin: 30px 0;
+    position: relative;
+}
+.input-box input{
+    width: 476px;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgb(255, 255, 255, .2);
+    border-radius: 40px;
+    color: #fff;
+    font-size: 18px;
+}
+.wrapper-2 .input-box ::placeholder{
+    color:#fff;
+    position: relative;
+    left: 20px;
+    font-size: 15px;
+    font-family: "Poppins", sans-serif ;
+}
+.wrapper-2 .input-box i{
+    position: absolute;
+    right: 20px;
+    top: 17px;
+    font-size: 20px;
+}
+.wrapper-2 .remember{
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    margin: -15px 0 15px;
+}
+.remember label input{
+    accent-color: #fff;
+    margin-right: 3px;
+}
+.remember a{
+    color: #fff;
+    text-decoration: none;
+}
+.remember a:hover{
+    color: aqua;
+}
+.remember a:hover{
+    text-decoration: underline;
+}
+.wrapper-2 .btn{
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    transition: all 0.25s ease-in 0s;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(0, 0, 0 .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+}
+.wrapper-2 .btn:hover{
+    transform: scale(1.050);
+}
+.wrapper-2 .register-link{
+    font-size: 14.5px;
+    text-align: center;
+    margin-top: 20px;
+}
+.register-link p a{
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+}
+.register-link p a:hover{
+    text-decoration: underline;
+    color: aqua;
+}
+
+/* (3) Заглавная страничка (45 Html)*/
+.head{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    float: right;
+    width: 50%;
+    flex-wrap: wrap;
+    margin-top: -380px;
+    margin-right: 50px;
+}
+
+.head .quest h2{
+    display: flex;
+    float: right;
+    font-size: 50px;
+    font-family: "Russo One", sans-serif;
+    font-weight: 300;
+    word-spacing: 7px;
+    margin-bottom: 25px;
+}
+.head .quest p{
+    font-family:"Open Sans", sans-serif;
+    font-size: 18px;
+    margin-bottom: 35px;
+    line-height: 32px;
+}
+.ripple-button{
+    margin-top: 6%;
+    margin-left: 48%;
+    overflow: hidden;
+    padding: 13px 45px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: #044488;
+    background-color:#fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.5s ease 0s;
+}
+.ripple-button:hover{
+    transform: scale(1.1);
+    background-color:#044488;
+    color: #fff;
+}
+.ripple-button a:visited{
+    color: inherit;
+}
+
+/* (4) Регистрационная страничка(? HTML)*/
+
+.contact-us{
+    margin-top: 13%;
+    padding: 70px 0px;
+}
+
+.contact-us h2{
+    font-family:"Poppins", sans-serif;
+    font-size: 45px;
+    word-spacing: 2px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.contact-us p{
+    font-family:"Open Sans", sans-serif;
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 35px;
+    line-height: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 10%; 
+    letter-spacing: 0.3px;
+}
+.contact-us form{
+    margin: 80px auto;
+    width: 600px;
+}
+
+.contact-us form .inline{
+    display: flex;
+    justify-content: space-between;
+}  
+.contact-us form.inline>div{
+    width: 50%;
+}
+.contact-us form label{
+    color:#fff ;
+    font-size: 16px;
+}
+
+.contact-us form .label-f{
+    position: relative;
+    right: 97px;
+}
+.contact-us form input,.contact-us form textarea{
+    background:#d3d3d3bb ;
+    border-radius: 10px;
+    border: 0.6px solid #CECECE;
+    display: block;
+    width: 100%;
+    padding: 14px 10px; 
+    outline: noen;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    color: #fff;
+    margin-top: 7px;
+    margin-bottom: 20px;
+}
+
+.contact-us form input.my-input{
+    width:130%;
+}
+.contact-us form input.my-input-2{
+    position: relative;
+    right:50%;
+    width: 148%;
+}
+.contact-us form .my-label{
+    position: relative;
+    right: 50%;
+}  
+.contact-us form button{
+    margin-top: 30px;
+    background:#fff;
+    border-radius: 10px;
+    padding: 15px 40px;
+    color:  #023061;
+    font-size: 17px;
+    font-weight: 400;
+    border: 0;
+    position: relative;
+    left: 220px;
+    cursor: pointer;
+    transition: all 500ms ease;
+}
+.contact-us form button:hover{
+    transform: scale(1.1);
+    background-color:#044c99;
+    color: #fff
+}
+
+.contact-us form  textarea{
+    resize: none;
+    height: 200px;
+} 
+
+/*Футер гад дэмит*/
+
+footer{
+    background: #000;
+    padding: 25px 0;
+}
+.footer-result{
+    position: relative;
+    top: 280px;
+}
+.blocks{
+    display:flex;
+    justify-content:space-between;
+}
+
+footer .blocks p{
+    width: 300px;
+    margin: 15px 0;
+    font-size: 16px;
+    margin-right: 20px;
+}
+
+footer .blocks a:visited{
+    color: inherit;
+}
+
+footer .blocks h4{
+    font-weight: 600;
+    font-size: 24px;
+    font-family: "Montserrat", serif;
+    margin-bottom: 17px;
+}
+footer .blocks ul{
+    list-style:none;
+}
+footer .blocks ul li{
+    margin-top: 7px;
+    opacity: 0.8;
+}
+
+footer hr{
+    margin: 30px 0;
+    border: 0;
+    height: 0.6px;
+    background: #898989;
+}
+footer>p{
+    text-align: center;
+    font-size: 16px;
+    font-family: "Montserrat", serif;
+}
+
+/* (5) Проектная часть, Основа*/
+
+.wrapper-3{
+    background: linear-gradient(#0f3d7a, #161616,#000000);
+    width: 100vw;
+    min-height: 100%;
+}
+.content-block{
+    margin-top: 7.3%;
+}
+
+.content-block h1{
+    text-align: center;
+    font-family:"Russo One", serif;
+    font-weight: 100;
+    font-size: 45px;
+    letter-spacing: 0.7px;
+    word-spacing: 2.5px;
+    margin-bottom: 25px;
+}
+
+.content-block p{
+    margin-left: 3.3%;
+    width: 95%;
+    text-align: center;
+    font-family: "Open Sans", serif;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing:0.3px;
+}
+
+.blocks{
+    margin-top: 155px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 45px;
+    margin-right: 45px
+}
+
+.block-1,.block-2,.block-3{
+    width: 378px;
+    height: 235px;
+    border: outset 3.5px white;
+    padding: 25px;
+    background: transparent;
+    border-radius: 13px;
+    margin-bottom: 120px; /*строка важности газд дэм для футера*/
+}
+.block-1 p,.block-2 p,.block-3 p{
+    margin-bottom: 25px;
+    margin-top: 15px;
+    font-size: 17px ;
+    font-family: "Montserrat" serif;
+    font-weight: 300 ;
+}
+.block-1 h4,.block-2 h4,.block-3 h4{
+    font-size: 20px ;
+    font-weight: 600 ;
+    font-family: "Russo One" serif;
+    color: #ffffffd8
+}
+.block-1 button,.block-2 button,.block-3 button{
+    padding: 10px 30px;
+    font-size: 18px;
+    color:#044488 ;
+    background-color:#fff;
+    font-family: "Poppins" serif;
+    border-radius: 6px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.5s ease 0s;
+    border: none;
+    position: relative;
+    left: 100px;
+}
+.block-1,.block-2,.block-3 a:link
+.block-1,.block-2,.block-3 a:visited  
+.block-1,.block-2,.block-3 a:hover 
+.block-1,.block-2,.block-3 a:active{ 
+    color: white !important; /* Цвет остается белым */
+    text-decoration: none;
+}
+
+
+.block-3 button{
+    margin-top: 30px;
+}
+.block-3 .progress-bar-container{
+    position: relative;
+    top: 30px;
+}
+.block-1 button:hover,.block-2 button:hover,.block-3 button:hover{
+    transform: scale(1.1);
+    background-color:#044488;
+    color: #fff;
+}
+.block-1 button,.block-2 button,.block-3 button a:visited{
+    color: #044488;;
+}
+.block-1 button a:visited{
+    color: inherit;
+}
+.block-2 button a:visited{
+    color: inherit;
+}
+.block-3 button a:visited{
+    color: inherit;
+}
+.block-3 p{
+    position: relative;
+    top: 20px;
+}
+
+/*Код для заполняющеся шкалы*/
+.progress-bar-container {
+    width: 100%;
+    max-width: 600px;
+    height: 25px;
+    background-color: #e0e0e0;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.progress-bar-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(to right, #84fab0, #8fd3f4);
+    border-radius: 12px;
+    transition: width 0.3s ease-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+
+/* block-1 !!!!*/
+#question-4{
+    height: 780px;
+}
+.wrapper-4{
+    height: 986px;
+}
+.wrapper-4 h1{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    width: 85%;
+    margin-left: 8%;
+    margin-bottom: 4.5%;
+    font-family: "Russo One" serif;
+    font-size: 45px;
+    font-weight: 600;
+    line-height: 62.5px;
+    letter-spacing: 0.85px;
+    word-spacing: 0.05px;
+}
+
+
+.content-block-1{
+    width: 47%;
+    margin-left: 18.5%;
+    border: 4px double #d3d3d3e8;
+    border-radius: 15px;
+    padding: 125px 205px 90px 125px;
+}
+
+.btn-continue{
+    position: relative;
+    left: 780px;
+    bottom: 80px;
+    padding: 13px 15px;
+    width: 20%;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+    font-family: "Montserrat" serif;
+    font-weight: 400;
+    color: #044488;
+    background-color:#fff;
+    transition: all 0.5s ease 0s;
+    cursor: pointer;
+}
+
+.btn-continue:hover{
+    transform: scale(1.1);
+    background-color:#04881a;
+    color: #fff;
+}
+
+.btn-back{
+    position: relative;
+    left: 710px;
+    top: 22px;
+    padding: 13px 45px;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+    font-family: "Montserrat" serif;
+    font-weight: 400;
+    color: #044488;
+    background-color:#fff;
+    transition: all 0.5s ease 0s;
+    cursor: pointer;
+}
+.btn-back:hover{
+    transform: scale(1.1);
+    background-color:#8d0905;
+    color: #fff;
+}
+
+.btn-back a:visited{
+    color: inherit;
+}
+
+/*Для блоков с вопросами*/
+.question-block {
+    display: none; /* Скрываем все блоки по умолчанию */
+}
+
+.question-block.active {
+    display: block; /* Показываем активный блок */
+}
+
+/*Полоса с вопросом*/
+.task-item {
+    margin-bottom: 25px;
+    padding: 12px 15px;
+    width: 105%;
+    border:none;
+    border-radius: 12px;
+    border: 2px solid #e0e0e0;
+    background-color: white;
+    color: #044488;
+    font-size: 19.4px;
+    font-family: "Open Sans" serif;
+    cursor: pointer;
+    transition: background-color 0.36s ease-in-out 0s;
+}
+
+.task-item:hover{
+    background-color:#044488;
+    color: white;
+    transform: scale(1.1);
+}
+
+.task-item input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2); /* Увеличиваем чекбокс */
+    cursor: pointer;
+}
+
+.task-item input[type="checkbox"]{
+    accent-color: rgb(9, 172, 9);
+}
+
+.task-item label {
+    cursor: pointer;
+    /* Чтобы метка занимала доступное пространство */
+}
+
+/* Стиль для выполненного задания */
+.task-item.completed {
+    background-color: #dff0d8;
+    border-color: #d6e9c6;
+    text-decoration: line-through;
+    color: #5cb85c;
+}
+
+
+
+/*block-2*/
+.question-block-2 h1{
+    display: inline-block;
+    flex-wrap: wrap;
+    text-align: center;
+    width: 87%;
+    margin-right: 5%;
+    margin-left: 6%;
+    margin-bottom: 4.5%;
+    font-family: "Open Sans", serif;
+    font-size: 45px;
+    font-weight: 600;
+    line-height: 66.6px;
+    letter-spacing: 0.80px;
+    word-spacing: 2px;
+    position: relative;
+    top: 165px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.question-text:hover {
+    color:rgb(197, 213, 216) ;
+}
+
+.options-wrapper {
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.5s ease-in-out;
+    margin-bottom: 367px; /*Бэк стронички до конца довести гад дэмыч*/
+    margin-top: 105px;
+    position: relative;
+    left: 28%;
+    width: 780px;
+    text-align: center;
+    transition: max-height 0.5s ease-in-out, padding 0.5s ease-in-out, margin-top 0.5s ease-in-out, margin-bottom 0.5s ease-in-out; /* Добавляем transition для padding */
+}
+.options-wrapper.open {
+    max-height: 220px;
+    margin-top: 105px;
+    margin-bottom: 145px;
+    position: relative;
+    left: 28%;
+    width: 780px;
+    text-align: center;
+}
+
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+}
+
+.option-item {
+    padding: 10px 15px;
+    background-color: #f8f9fa;
+    color: #555;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: "Montserrat" serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.option-item:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.option-item:active {
+    background-color: #004085;
+}
+
+.answer-display {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    min-height: 40px;
+    position: fixed;
+    bottom: 0px;
+    right: -5px;
+    width: 1900px;
+}
+
+/* Разные стили для результатов */
+.answer-display.correct {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    text-align: center;
+    font-size: 16px;
+    letter-spacing: 1.5px;
+    font-family: "Montserrat",  serif;
+}
+
+.answer-display.incorrect {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    text-align: center;
+    font-size: 16px;
+    letter-spacing: 1.5px;
+    font-family: "Montserrat",  serif;
+}
+
+.answer-display.visible {
+    opacity: 1;
+}
+
+
+.btn-back-2{
+    display:none;
+    position: relative;
+    left: 828px;
+    top: 150px;
+    padding: 15px 35px;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+    font-family: "Montserrat" serif;
+    font-weight: 400;
+    color: #044488;
+    background-color:#fff;
+    transition: all 0.5s ease 0s;
+    cursor: pointer;
+}
+.btn-back-2:hover{
+    transform: scale(1.1);
+    background-color:#8d0905;
+    color: #fff;
+}
+
+.btn-back-2 a:visited{
+    color: inherit;
+}
+
+
+/*block-3*/
+
+.quiz-container {
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow-y: auto;
+}
+
+.question {
+    width: 1650px;
+    height: 100px;
+    flex-wrap: wrap;
+    text-align: center;
+    font-size: 33.4px;
+    font-weight: 600;
+    font-family: "Montserrat", serif;
+    color: white;
+    margin-left: 6.5%;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+    letter-spacing: 1.1px;
+    word-spacing: 1.5px;
+}
+.answers {
+    margin-top: 35px;
+    margin-bottom: 20px;
+    margin-left: 20%;
+}
+
+.answers label {
+    display: block;
+    width: 1050px;
+    padding: 10px 20px;
+    background-color: white;
+    margin-bottom: 10px;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 12px;
+    color:#044488;
+    font-family: "Open Sans", serif;
+    transition: background-color 0.36s ease-in-out 0s;
+}
+
+.answers label:hover{
+    background-color: #0656aa;
+    color: white;
+    transform: scale(1.1);
+}
+
+.answers input[type="radio"] {
+    margin-right: 10px;
+}
+
+#next-btn {
+    background-color: white;
+    color: #044488;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 17px;
+    font-family: "Montserrat",serif;
+    width: 20%;
+    margin-top: 20px;
+    margin-left: 39%;
+    transition: all 0.5s ease 0s;
+}
+
+#next-btn:hover {
+    transform: scale(1.1);
+    background-color:#04881a;
+    color: white;
+}
+
+#image-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#quiz-image {
+    max-width: 16%;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+
+.option-label {
+    display: block;
+    margin-bottom: 12px;
+    padding: 10px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.option-label:hover {
+    background-color: #f8f9fa;
+}
+
+/* Стили для чекбокса */
+.option-label input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+    /* Убираем стандартный вид и создаём свой */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+/* Стиль для отмеченного чекбокса */
+.option-label input[type="checkbox"]:checked {
+    background-color: #4CAF50; /* Зелёный фон */
+    border-color: #4CAF50; /* Зелёная рамка */
+}
+
+/* Добавляем галочку внутри чекбокса при выборе */
+.option-label input[type="checkbox"]:checked::after {
+    content: '';
+    position: absolute;
+    left: 2.5px;
+    top: 0px;
+    width: 4.5px;
+    height: 9.5px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Стиль для текста выбранного варианта */
+.option-label.checked span {
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+/* Стиль для выбранного варианта — зелёный фон и зачёркивание */
+.option-label.checked {
+    background-color: #e8f5e9; 
+    padding: 10px;
+    border-radius: 6px;
+    transition: all 0.2s ease; 
+}
+
+/* Зачёркивание текста зелёной линией */
+.option-label.checked span {
+    text-decoration: line-through;
+    text-decoration-color: #4CAF50; 
+    text-decoration-thickness: 3px; 
+    color: #38993d; 
+    font-weight: bold;
+}
+
+.btn-back-3{
+    position: relative;
+    left: 1190px;
+    top: -18px;
+    padding: 13px 45px;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+    font-family: "Montserrat" serif;
+    font-weight: 400;
+    color: #044488;
+    background-color:#fff;
+    transition: all 0.5s ease 0s;
+    cursor: pointer;
+}
+.btn-back-3:hover{
+    transform: scale(1.1);
+    background-color:#8d0905;
+    color: #fff;
+}
+
+.btn-back-3 a:visited{
+    color: inherit;
+}
+
+/*Страничка с результатами*/
+
+.results-container{
+    margin-bottom: 25%;
+}
+
+.results-container h1{
+    padding-top: 155px;
+    font-size:45px ;
+    font-family: "Montserrat",serif;
+    text-align:center ;
+    letter-spacing: 1.50px;
+}
+
+.results-container p{
+    margin-top: 10px;
+    font-family: "Open Sans",serif;
+    font-size: 25px;
+    position: relative;
+    top: 55px;
+    left: 815px;
+}
+
+.results-container .text-p{
+    position: relative;
+    top: 90px;
+    left:693px ;
+    font-family: "Montserrat",serif;
+    font-size: 17px;
+}
+
+.results-container button{
+    display:block;
+    position: relative;
+    left: 790px;
+    top: 150px;
+    padding: 15px 55px;
+    margin-bottom: 185px;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+    font-family: "Montserrat" serif;
+    font-weight: 400;
+    color: #044488;
+    background-color:#fff;
+    transition: all 0.5s ease 0s;
+    cursor: pointer;
+}
+
+.results-container button:hover{
+    transform: scale(1.1);
+    background-color:#8d0905;
+    color: #fff;
+}
+
+.my-email{
+    margin-top: 150px;
+}
+.about-me{
+    position: relative;
+    left: 750px;
+    bottom: 250px;
+}
+
+.about-me h3{
+    font-size: 35px;
+    font-family: "Montserrat",serif;
+    margin-bottom: 20px;
+}
+.about-me p{
+    font-size: 20px;
+    font-family: "Open Sans",serif;
+    font-weight: 580;
+    width: 950px;
+}
+.block-{
+    background: #1B1B1B;
+    border: 1px solid rgb(231, 230, 230);
+    margin-top: 40px;
+    margin-left: 40px;
+    border-radius: 10px;
+    padding: 40px 3%;
+    width: 550px;
+    height: 180px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.block- h4{
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+.block- p{
+    width: 590px;
+    margin-bottom: 85px
+}
+
+.email-check{
+    position: relative;
+    left: -720px;
+    top: 85px;
+}
+
+.email .block- input{
+    background:#fff;
+    outline: none;
+    border: 0;
+    border-radius: 5px;
+    width: 530px;
+    font-family: 'Poppins',sans-serif;
+    font-weight: 400;
+    padding: 15px 15px;
+    position: relative;
+    right: -130px;
+    z-index: 1;
+}
+.email .block- input::placeholder{
+    color: #898989;
+}
+.block- button{
+    position: relative;
+    left: 550px;
+    bottom: 42px;
+    background-color: #044488;
+    color: #fff;
+    font-size: 13px;
+    padding: 10px 35px;
+    border-radius: 10px;
+    transition: all 500ms ease;
+    position: relative;
+    z-index: 2;
+}
+.block- button{
+    cursor: pointer;
+    border: 0;
+}
